@@ -2,7 +2,7 @@ Starting from Scratch
 -------------------------
 First, assumptions: you have buffalo, golang and git set up as well as have your ssh key in your settings on the gitlab instance.
 
-You first need to find your `$GOPATH`. The easiest way to do this is to open a terminal(or powershell on windows) and run the command `go env`. You are looking for the line that will look something like: `GOPATH="/home/<username>/.go"` Inside of this folder will be another folder called `src` you will need to create a series of folders in this `src` folder so that in the end you are in a folder with the path: `$GOPATH/src/cpsg-git.mattclark.guru/highlands/`
+You first need to find your `$GOPATH`. The easiest way to do this is to open a terminal(or powershell on windows) and run the command `go env`. You are looking for the line that will look something like: `GOPATH="/home/<username>/.go"` Inside of this folder will be another folder called `src` you will need to create a series of folders in this `src` folder so that in the end you are in a folder with the path: `$GOPATH/src/github.com/mclark4386/`
 
 This where we will `clone` the repo so goto this folder with `cd $GOPATH/src/github.com/mclark4386/` and then clone the repo with the command `git clone git@github.com:mclark4386/dt_benchmark.git` (or use the gui if you perfer). This will pull down the entire code base into a new folder called `dt_benchmark` exactly where it needs to be for golang's packaging tools to work
 
