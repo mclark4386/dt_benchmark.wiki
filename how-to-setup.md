@@ -28,7 +28,7 @@ Run `go get -u -v github.com/gobuffalo/buffalo/buffalo` to install buffalo if yo
 
 Make sure you have yarn installed. If not install it [here!](https://yarnpkg.com/lang/en/docs/install/)
 
-From inside the project directory run `buffalo setup`, assuming you have everything setup and the DB running this will do all of this **for you (YOU DO NOT NEED TO RUN THESE IF IT COMPLETES SUCCESSFULLY)**:
+From inside the project directory run `buffalo setup`, assuming you have everything setup and the DB running this will do all of this **for you (YOU DO NOT NEED TO RUN THE FOLLOWING IF SETUP COMPLETES SUCCESSFULLY)**:
   * run `dep ensure` to make sure you have all the dependencies set up properly
   * run `yarn install` to get your frontend stack set up for dev
   * create the DBs for dev and testing
