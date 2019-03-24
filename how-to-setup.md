@@ -1,6 +1,8 @@
 Starting from Scratch
 -------------------------
-First, assumptions: you have buffalo, golang and git set up as well as have your ssh key in your settings on the gitlab instance.
+First, assumptions: you have [buffalo](https://gobuffalo.io/en/docs/installation), [golang](https://www.gopherguides.com/courses/preparing-your-environment-for-go-development) and git set up as well as have your ssh key in your settings on github.
+
+[Clara](https://github.com/gobuffalo/clara) is a cool little helper that Mark Bates wrote to help with your buffalo development environment. To install it after your go and buffalo are set up simply run `go get -u github.com/gobuffalo/clara` and then once that is finished you can run `clara` and follow the instructions to make sure your system has all of the dependencies installed(npm, etc).
 
 You first need to find your `$GOPATH`. The easiest way to do this is to open a terminal(or powershell on windows) and run the command `go env`. You are looking for the line that will look something like: `GOPATH="/home/<username>/.go"` Inside of this folder will be another folder called `src` you will need to create a series of folders in this `src` folder so that in the end you are in a folder with the path: `$GOPATH/src/github.com/mclark4386/`
 
